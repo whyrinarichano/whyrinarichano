@@ -1,135 +1,85 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=6994CDEE&text=&animation=twinkling&height=80)
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Alkatra&weight=500&size=45&duration=3500&pause=3&color=6994CDEE&center=false&vCenter=false&multiline=true&repeat=true&width=1000&height=100&lines==Whyrinarichano🏦)](https://git.io/typing-svg)
- 
-<div align="left">
+![header](https://capsule-render.vercel.app/api?type=waving&color=6994CDEE&text=&height=80)
 
-<!--타이틀 부분-->
-<!--
-<div align="center">
-  <img src="https://github.com/oka1313/oka1313/assets/101691440/92118a53-c5b6-40bc-b130-bf8c398d7b51" />
-</div>
--->
-# 🧑🏻‍🏫  Current Education 🧑🏻‍🏫
-## KDA
-[😺KDA git hub link](https://github.com/whyrinarichano/KDA_study/tree/main)
+# 이찬호 (Whyrinarichano) 🏦
 
-[📄Stock_analysis - 공적분을 활용한 페어 트레이딩 전략 (5/14 카카오 종가 예측)](https://colab.research.google.com/drive/1eDBiN0xKKs7yBglbSrCBqwiHBfcUmIhy?usp=sharing)
+**믿을 수 있는 금융 AI 개발자**
 
-[A/B test 분석 및 실습](https://colab.research.google.com/drive/18LhPyH-oIX0d_-akXsIt7qExmLCG2sVD?usp=sharing)
+금융 AI 서비스와 AI Agent 평가 도구를 만듭니다.
 
-[✏️Postgress - SQL 쿼리문 이해와 연습 문제 풀이](https://docs.google.com/presentation/d/1x_5fQ3mjzRCJGU77pQwvDaBFIty_aB5VfTkbkR36ICQ/edit?slide=id.p#slide=id.p)
-
-
-
-
+| 바로 보기 | 무엇인가 |
+|---|---|
+| [**FINCAST**](https://whyrinarichano.github.io/fincast-demo/) | 종목 리포트를 팟캐스트로 듣는 서비스 |
+| [**금융 AI 평가 튜토리얼**](https://whyrinarichano.github.io/finance-ai-eval-tutorial/) | 금융 상담 AI Agent 평가를 5단계로 체험하는 튜토리얼 (기업뱅킹, 법인 결제, 증권담보대출, 보험) |
 
 <br>
 
+## 🚀 Main Projects
 
-
-
-# 📝  Main Projects 📝
-
-<br>
-
-## Quant - Papers 동아리
-[📄  BTC future / spot DB 구축 ](https://github.com/whyrinarichano/BTC_DB)
-  
-<br>
-
-## Crame
-[📄  BTC trading AI model 개발](https://github.com/CrameProject/AIModelling/tree/ch_backtest)
-
-<br>
-  
-## VIS LAB
-[📄 NLPCA 논문 분석 / VIS LAB ](https://great-route-c7b.notion.site/1be323fc6f11809fb352c73352913759)
-
-[📄 TS2VEC 논문 분석 / VIS LAB](https://docs.google.com/presentation/d/1dsIFdTANq3bFNPwoHsJB9yb6d1wiX-E25Vxeu7CZjGg/edit?usp=sharing)
-
-[📄 2023 전력사용량 예측 AI 경진대회 : EDA 기술 설명 및 아이디어 발표 자료](https://docs.google.com/presentation/d/1syYWG1Sv8o7TZpAl3l8WkANc14u7CXLaWl8jLHGWjTc/edit?usp=sharing)
-[2023 전력사용량 예측 AI 경진대회](https://dacon.io/competitions/official/236125/overview/description)
-
+- [FINCAST: 리포트를 팟캐스트로](https://github.com/whyrinarichano/fincast-demo)
+- [금융 AI Agent 평가 (UI/Tutorial)](https://github.com/whyrinarichano/finance-ai-eval-tutorial)
+- 법률 문서 정합성 뷰어
 
 <br>
 
+## 📄 Research
 
-# 🏆 conference 🏆
-[👨🏼‍🏫 xgboost 모델을 활용한 주가 상승 하락 예측 모델 발표 / 🏆 숭실 XAI - 아카데미 우수상](https://docs.google.com/presentation/d/1b8lmpaXrNVy6zdt4JhxjYY861bLzn2jp/edit?usp=sharing&ouid=111215975758966870085&rtpof=true&sd=true)
-
-[📄뉴스 감정 분석 LLM 모델을 활용한 국내 주식 시장 공포 탐욕 지수 / 🏆 KB 국민은행, 미래에셋증권](https://github.com/whyrinarichano/whyrinarichano/blob/main/%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2%E1%84%8B%E1%85%A6%E1%84%89%E1%85%A6%E1%86%BA%E1%84%8C%E1%85%B3%E1%86%BC%E1%84%80%E1%85%AF%E1%86%AB%E1%84%87%E1%85%A9%E1%84%80%E1%85%A9%E1%84%89%E1%85%A5.pdf)
-
-
-
-
-<br>
-
-
-# 📝  Papers 📝
-[📄 주식 트레이딩 강화학습 모델 하이퍼파라미터 튜닝을 위한 실험 보고서 제작 / 🎓 숭실대 딥러닝 수업](https://github.com/whyrinarichano/whyrinarichano/blob/main/reinforcement%20learning%E1%84%8B%E1%85%B3%E1%86%AF%20%E1%84%92%E1%85%AA%E1%86%AF%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%8C%E1%85%AE%E1%84%89%E1%85%B5%E1%86%A8%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B5%E1%86%BCV2.pdf)
-
-
-[📄 TradeMaster: A Holistic Quantitative Trading Platform Empowered by Reinforcement Learning / 논문 번역](https://blog.naver.com/whyribamichano/223714673308)  
-
+| 연구 | 내용 |
+|---|---|
+| [KLEAR (arXiv 2611.09223)](https://arxiv.org/abs/2611.09223) | 한국어 LLM 벤치마크. DATUMO 소속 검수자로 문항 검수 참여 (Acknowledgments, Dataset Contributors) |
+| [강화학습 주식 트레이딩 실험 보고서](https://github.com/whyrinarichano/whyrinarichano/blob/main/reinforcement%20learning%E1%84%8B%E1%85%B3%E1%86%AF%20%E1%84%92%E1%85%AA%E1%86%AF%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB%20%E1%84%8C%E1%85%AE%E1%84%89%E1%85%B5%E1%86%A8%20%E1%84%90%E1%85%B3%E1%84%85%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B5%E1%86%BCV2.pdf) | DQN, A2C, A3C와 CNN, LSTM, DNN 조합 비교. 숭실대 딥러닝 수업 |
+| [TS2VEC 논문 분석](https://docs.google.com/presentation/d/1dsIFdTANq3bFNPwoHsJB9yb6d1wiX-E25Vxeu7CZjGg/edit?usp=sharing) | VIS LAB 학부연구생 |
+| [NLPCA 논문 분석](https://great-route-c7b.notion.site/1be323fc6f11809fb352c73352913759) | VIS LAB 학부연구생 |
 
 <br>
 
+## 🏆 Awards & Challenges
 
-<!--내용 부분-->
-# 🔨 Once I've used 🔨
-<!--
-<h3 align="center">✨ Tech Stack ✨</h3>
-<br>
-<div align="center">
-</div>
-<br>
--->
-
-<h3 align="center">📚 Studying 📚</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />&nbsp
-  <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>&nbsp
-  <img src="https://img.shields.io/badge/pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/numpy-4d77cf.svg?style=for-the-badge&logo=numpy&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/Matplotlib-11557c.svg?style=for-the-badge&logo=Matplotlib&logoColor=white" />&nbsp
-</div>
+| 활동 | 결과 |
+|---|---|
+| 2024 서초구-서울교육대학교-숭실대학교 AI+X 아카데미 'AI프로젝트' 발표회 | **우수상** (2024.09, 2인 팀) |
+| 2023 숭실대학교 IT대학 소프트웨어 공모전: 온리원 | **은상** (2023.08, 4인 팀) |
+| KB국민은행 AI Challenge: 뉴스 감정 분석 KOSPI 공포탐욕지수 | 참가 (3인 팀). BERT 데이터 구축, 검수, 학습 담당. F1 0.852 |
 
 <br>
-<h3 align="center">🛠 Tools 🛠</h3>
-<div align="center">
-  <img src="https://img.shields.io/badge/git-F05033.svg?style=for-the-badge&logo=git&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" />&nbsp
-  <img src="https://img.shields.io/badge/Notion-F3F3F3.svg?style=for-the-badge&logo=notion&logoColor=black" />&nbsp
-</div>
+
+## 🎓 Education
+
+| 과정 | 내용 |
+|---|---|
+| 키움디지털아카데미 1기 (키움증권) | 빅데이터 전문가 양성 과정 수료 (2025.04 ~ 2025.07, 568시간) |
+| 2024 서초구-숭실대학교 AI+X 아카데미 | AI프로젝트 과정 수료 (2024.07 ~ 2024.09, 60시간) |
 
 <br>
-<div align="center">
-  <img src="https://img.shields.io/badge/VSCode-2C2C32.svg?style=for-the-badge&logo=visual-studio-code&logoColor=22ABF3" />&nbsp
-  <img src="https://img.shields.io/badge/jupyter-2C2C32.svg?style=for-the-badge&logo=jupyter&logoColor=F37726" />&nbsp
-  <img src="https://img.shields.io/badge/Colab-2C2C32.svg?style=for-the-badge&logo=googlecolab&logoColor=F9AB00" />&nbsp
-</div>
+
+## 📊 Quant & Data
+
+| 프로젝트 | 내용 |
+|---|---|
+| [BTC_DB](https://github.com/whyrinarichano/BTC_DB) | BTC 선물, 현물 DB 구축 (Quant Papers 동아리) |
+| [BTC 트레이딩 AI 모델](https://github.com/CrameProject/AIModelling/tree/ch_backtest) | BTC 트레이딩 모델 개발과 백테스트 (Crame) |
+| [공적분 페어 트레이딩](https://colab.research.google.com/drive/1eDBiN0xKKs7yBglbSrCBqwiHBfcUmIhy?usp=sharing) | 주가 공적분 분석과 카카오 종가 예측 |
+| [A/B test 실습](https://colab.research.google.com/drive/18LhPyH-oIX0d_-akXsIt7qExmLCG2sVD?usp=sharing) | 분석 및 실습 |
+| [KDA_study](https://github.com/whyrinarichano/KDA_study) | 데이터 분석 학습 기록 |
+
 <br>
 
-<!--
-<h3 align="center">📫 Contact 📫</h3>
--->
-<!--
-<div align="center">
-  <a href="https://velog.io/@oka1313">
-    <img src="https://img.shields.io/badge/Velog-1EBC8F?style=for-the-badge&logo=velog&logoColor=white" />&nbsp
-  </a>
-  <a href="mailto:oka1313@gmail.com">
-    <img
-      src="https://img.shields.io/badge/oka1313@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>&nbsp
-  </a>
-</div>
--->
+## 🛠 Tech Stack
 
-# ✏️Current Stats✏️
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Whyrinarichano&show_icons=true&theme=radical)
+**AI**
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-444444?style=flat-square)
 
-## Current Language
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Whyrinarichano&layout=compact)
+**Backend & Web**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-
-
+**Data & Tools**
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-4d77cf?style=flat-square&logo=numpy&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
