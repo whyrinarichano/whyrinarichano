@@ -9,12 +9,14 @@
 | 바로 보기 | 무엇인가 |
 |---|---|
 | [**FINCAST**](https://whyrinarichano.github.io/fincast-demo/) | 종목 리포트를 팟캐스트로 듣는 서비스 |
+| [**대출심사 AI 평가 스튜디오**](https://whyrinarichano.github.io/loan-agent-eval/) | XGBoost 신용평가모형과 대출심사 AI Agent를 함께 평가하는 플랫폼 (모형 검증 → 쿼리 → 루브릭 → 결과 → Human 검수) |
 | [**금융 AI 평가 튜토리얼**](https://whyrinarichano.github.io/finance-ai-eval-tutorial/) | 금융 상담 AI Agent 평가를 5단계로 체험하는 튜토리얼 (기업뱅킹, 법인 결제, 증권담보대출, 보험) |
 
 <br>
 
 ## 🚀 Main Projects
 
+- [대출심사 AI 평가 스튜디오: 신용평가모형 + 심사 Agent](https://github.com/whyrinarichano/loan-agent-eval) · 심사 정확도 58% → 92%, 서류 속 지시문 탐지 0/16 → 14/16
 - [FINCAST: 리포트를 팟캐스트로](https://github.com/whyrinarichano/fincast-demo)
 - [금융 AI Agent 평가 (UI/Tutorial)](https://github.com/whyrinarichano/finance-ai-eval-tutorial)
 - 법률 문서 정합성 뷰어
@@ -70,6 +72,8 @@
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-444444?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 **Backend & Web**
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
